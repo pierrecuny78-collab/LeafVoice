@@ -14,3 +14,5 @@ GitHub Actions génère un APK debug avec JDK 17 et Android SDK.
 
 ## Évolutions prévues
 Nommage des mémos, dossiers, recherche, partage/export, minuterie, pause/reprise et transcription facultative.
+
+CI: compilation automatisée de l'APK debug sur les changements de la branche principale.
